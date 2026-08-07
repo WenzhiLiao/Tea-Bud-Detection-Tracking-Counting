@@ -184,7 +184,6 @@ This project builds upon the excellent work of the open-source community. We wou
 
 - Ultralytics for providing the YOLO11 and RT-DETR implementations that serve as the backbone of this project. Their continuous contributions to the computer vision community are invaluable.
 
-- BoT-SORT for the robust tracking algorithm that enables reliable multi-object tracking in agricultural scenarios.
 
 
 
