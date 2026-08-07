@@ -155,15 +155,15 @@ python src/RT_DETR_track.py
 
 If you find this work useful for your research, please consider citing:
 
-
-@article{tea_bud_detection2026,
+```bibtex
+@article{wang2026cross,
   title={A Cross-Domain Benchmark for Tea Bud Detection and Counting Using UAV and Smartphone Imagery},
-  author={Zhaodong Wang, Hao You, Wenzhi Liao, Kun Hu, Zhengyu Xiong},
+  author={Wang, Zhaodong and You, Hao and Liao, Wenzhi and Hu, Kun and Xiong, Zhengyu},
   journal={Computers and Electronics in Agriculture},
   year={2026},
-  url={submitted}
+  note={Submitted}
 }
-
+```
 
 ## 📄 License
 
